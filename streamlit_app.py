@@ -349,7 +349,7 @@ if any(not values.empty for values in boxplot_data):
 
     ax.boxplot(
         boxplot_data,
-        labels=["Credit Card", "Boleto", "Voucher", "Debit Card"]
+        tick_labels=["Credit Card", "Boleto", "Voucher", "Debit Card"]
     )
 
     ax.set_xlabel("Payment Type")
